@@ -359,6 +359,16 @@
     ]
   },
   {
+    "name": "lab-result-interpreter",
+    "description": "Interpret clinical lab results (HbA1c, lipid panel, eGFR/KFRE, FIB-4/FLI, hepatitis B, SI/US units) via Health Vietnam MCP calculators",
+    "source": "healthvietnam/healthvietnam.com/skills/lab-result-interpreter",
+    "tags": [
+      "health",
+      "clinical",
+      "mcp"
+    ]
+  },
+  {
     "name": "lark-approval",
     "description": "Lark Approval skill for AI agent workflows",
     "source": "larksuite/cli/lark-approval",
